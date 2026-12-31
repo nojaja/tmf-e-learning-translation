@@ -1,6 +1,6 @@
 {
   "name": "tmf-e-learning-translation",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "tmf-e-learning-translation",
   "main": "index.js",
   "scripts": {
@@ -54,13 +54,13 @@
     }
   },
   "overrides": {
-    "tar": "^8.1.7",
+    "tar": "^8.1.9",
     "@electron/asar": "^4.3.4",
     "app-builder-lib": {
-      "minimatch": "^11.0.12"
+      "minimatch": "^11.0.31"
     },
     "@electron/universal": {
-      "minimatch": "^11.0.12"
+      "minimatch": "^11.0.31"
     }
   },
   "engines": {
